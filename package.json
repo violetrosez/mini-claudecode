@@ -1,0 +1,39 @@
+{
+  "name": "mini-claudecode",
+  "version": "1.0.0",
+  "description": "test",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx src/entrypoint/cli.ts",
+    "build": "tsc",
+    "start": "node dist/entrypoint/cli.js",
+    "test": "tsx src/test/test-steam.ts"
+  },
+  "bin": {
+    "agent": "dist/entrypoint/cli.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/violetrosez/mini-claudecode.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/violetrosez/mini-claudecode/issues"
+  },
+  "homepage": "https://github.com/violetrosez/mini-claudecode#readme",
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "@types/react": "^19.2.17",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.104.2",
+    "dotenv": "^17.4.2",
+    "ink": "^7.0.6",
+    "react": "^19.2.7"
+  }
+}

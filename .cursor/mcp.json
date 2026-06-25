@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "mcp-feedback-enhanced": {
+      "command": "c:\\Users\\WPS\\.cursor\\extensions\\mcp-feedback.cursor-feedback-2-2.4.0\\dist\\bin\\mcp-server.exe",
+      "args": [],
+      "env": {
+        "MCP_FEEDBACK_WORKSPACE_ID": "c32fc30317a2",
+        "MCP_FEEDBACK_WORKSPACE_FOLDER": "d:\\AI\\mini-claudecode",
+        "MCP_FEEDBACK_WORKSPACE_NAME": "mini-claudecode",
+        "MCP_FEEDBACK_STATE_DB": "c:\\Users\\WPS\\AppData\\Roaming\\Cursor\\User\\workspaceStorage\\076de00edd88bcf67f67d0263b2c875b\\state.vscdb"
+      },
+      "timeout": 600,
+      "autoApprove": [
+        "interactive_feedback"
+      ]
+    }
+  }
+}
